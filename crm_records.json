@@ -1,0 +1,713 @@
+[
+  {
+    "id": "LEAD-0001",
+    "created_at": "2026-06-04T08:04:11.656906",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS)",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_b",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "scaling sales operations",
+        "optimizing marketing campaigns",
+        "improving customer engagement"
+      ],
+      "tech_stack": [
+        "Salesforce",
+        "Marketo",
+        "HubSpot"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Growth Potential with AI-Powered Solutions",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly's recent partnership with a leading marketing automation platform and was impressed by the company's focus on AI-powered sales and marketing solutions. With your experience in operations and sales, I believe our solutions could help address some of the challenges you're facing, such as scaling sales operations and optimizing marketing campaigns. I'd love to discuss how our solutions can help Growthly continue its revenue growth trajectory. Would you be open to a brief call to explore further? Best regards, [Your Name]",
+      "personalization_notes": "Sarah's experience in operations and sales, Growthly's focus on AI-powered solutions, and the company's recent partnerships and revenue growth"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and address pain points"
+  },
+  {
+    "id": "LEAD-0002",
+    "created_at": "2026-06-04T08:04:13.910270",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS) and Data Analytics",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_a",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "data silos",
+        "scalability issues",
+        "data quality concerns"
+      ],
+      "tech_stack": [
+        "Snowflake",
+        "Tableau",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Data-Driven Success for DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer's recent partnership with a leading cloud provider and was impressed by the company's commitment to innovation in the data analytics space. With your experience in sales leadership, I believe you understand the importance of scalable and secure data solutions. I'd love to explore how our services can help address data silos, scalability issues, and data quality concerns, ultimately driving business growth for DataLayer. Our solutions have helped similar companies in the SaaS and data analytics industry, and I think we could have a valuable conversation. Looking forward to hearing from you.",
+      "personalization_notes": "Marcus has experience in sales leadership roles and DataLayer has been recognized as a top innovator in the data analytics space"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore how our services can address DataLayer's specific pain points"
+  },
+  {
+    "id": "LEAD-0003",
+    "created_at": "2026-06-04T08:04:16.246390",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Artificial Intelligence and Machine Learning",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "inefficient document processing",
+        "manual data extraction",
+        "limited workflow automation"
+      ],
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Streamlining Business Operations with AI",
+      "first_touch_email_body": "Hi Priya, I came across Loopform and was impressed by your mission to simplify business operations using cutting-edge technology. With your background in computer science and AI research, I believe our solutions could complement your vision. I'd love to explore how we can help optimize Loopform's workflows and document processing. Our expertise in AI and automation could help address the pain points you're currently facing. Looking forward to discussing this further.",
+      "personalization_notes": "Priya's background in computer science and AI research, and Loopform's mission to simplify business operations using technology"
+    },
+    "next_steps": "Schedule a call to discuss potential solutions and explore how our expertise can help Loopform achieve its goals"
+  },
+  {
+    "id": "LEAD-0004",
+    "created_at": "2026-06-04T12:27:30.868445",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS)",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_b",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "scaling sales operations",
+        "optimizing marketing campaigns",
+        "improving customer engagement"
+      ],
+      "tech_stack": [
+        "Salesforce",
+        "Marketo",
+        "HubSpot"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Enhancing Growthly's Sales and Marketing Capabilities",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly's recent partnership with a leading CRM provider and was impressed by the company's commitment to innovation. With your experience in operations and sales, I believe our solutions could help address some of the challenges you're facing, such as scaling sales operations and optimizing marketing campaigns. I'd love to discuss how our AI-powered solutions can support Growthly's growth strategy. Our expertise in integrating with platforms like Salesforce, Marketo, and HubSpot could be a great fit for your tech stack. Let's schedule a call to explore further.",
+      "personalization_notes": "Sarah's experience in operations and sales, Growthly's focus on AI-powered solutions, and the company's recent partnerships and product launches make this prospect unique."
+    },
+    "next_steps": "Schedule a call to discuss how our solutions can support Growthly's growth strategy and address their pain points."
+  },
+  {
+    "id": "LEAD-0005",
+    "created_at": "2026-06-04T12:27:33.676272",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Data Analytics",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_a",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "data silos",
+        "scalability issues",
+        "insufficient data insights"
+      ],
+      "tech_stack": [
+        "Snowflake",
+        "Tableau",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Data Potential for DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer's recent partnership with a leading cloud provider and was impressed by the company's commitment to innovation in the data management space. As someone with experience leading sales teams in data analytics, I believe you understand the importance of scalable and secure data solutions. Our platform can help address data silos, scalability issues, and insufficient data insights, empowering your team to make data-driven decisions. I'd love to discuss how our solution can support DataLayer's continued growth and success.",
+      "personalization_notes": "Marcus has experience in leading sales teams in the data analytics space, and DataLayer has been recognized as a top innovator in the data management industry"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and address specific pain points"
+  },
+  {
+    "id": "LEAD-0006",
+    "created_at": "2026-06-04T12:27:35.730608",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Artificial Intelligence and Machine Learning",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "inefficient document processing",
+        "manual data extraction",
+        "limited workflow automation"
+      ],
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Streamlining Workflow Automation at Loopform",
+      "first_touch_email_body": "Hi Priya, I came across Loopform's innovative approach to AI-powered document processing and was impressed by the company's mission to simplify business operations. With your background in computer science and AI research, I believe our solutions could complement Loopform's goals. I'd love to discuss how our technology can help address inefficient document processing, manual data extraction, and limited workflow automation. Looking forward to exploring potential synergies. Best regards, [Your Name]",
+      "personalization_notes": "Priya's background in computer science and AI research, and Loopform's mission to simplify business operations using technology"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore synergies"
+  },
+  {
+    "id": "LEAD-0007",
+    "created_at": "2026-06-05T05:15:28.414087",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS)",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_b",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "scaling sales operations",
+        "optimizing marketing ROI",
+        "enhancing customer engagement"
+      ],
+      "tech_stack": [
+        "Salesforce",
+        "HubSpot",
+        "Slack"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Growth Potential with AI-Powered Solutions",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly's recent partnership with a leading marketing automation platform and was impressed by the company's commitment to innovation. With your experience in operations and sales, I believe our AI-powered solutions could help address some of the challenges you're facing, such as scaling sales operations and optimizing marketing ROI. I'd love to discuss how our solutions can support Growthly's continued growth and success. Would you be open to a brief call to explore further? Best regards, [Your Name]",
+      "personalization_notes": "Sarah's experience in operations and sales, Growthly's focus on AI-powered solutions, and the company's recent partnerships and product updates make this prospect unique."
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and address pain points"
+  },
+  {
+    "id": "LEAD-0008",
+    "created_at": "2026-06-05T05:15:30.439004",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS) and Data Analytics",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_a",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "data silos",
+        "scalability issues",
+        "data governance"
+      ],
+      "tech_stack": [
+        "Snowflake",
+        "Tableau",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Data Potential for DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer's recent partnership with a leading cloud provider and was impressed by the company's innovative approach to data management and analytics. As someone with experience in sales leadership roles, I believe you understand the importance of scalable and secure data solutions. I'd love to explore how our solutions can help address data silos, scalability issues, and data governance challenges at DataLayer. Our expertise in integrating and managing data from various sources could be a great fit for your team. Let's discuss further.",
+      "personalization_notes": "Marcus has experience in sales leadership roles and DataLayer has been recognized as a top innovator in the data analytics space"
+    },
+    "next_steps": "Schedule a follow-up call to discuss data management and analytics solutions"
+  },
+  {
+    "id": "LEAD-0009",
+    "created_at": "2026-06-05T05:15:32.589758",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Artificial Intelligence and Machine Learning",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "inefficient document processing",
+        "manual data extraction",
+        "limited workflow automation"
+      ],
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "AWS"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Streamlining Workflow Automation at Loopform",
+      "first_touch_email_body": "Hi Priya, I came across Loopform's innovative approach to document processing and workflow automation, and I was impressed by the company's mission to simplify business operations using technology. With your background in computer science and AI research, I believe our solutions could complement Loopform's goals. I'd love to discuss how our technology can help address pain points such as inefficient document processing and manual data extraction. Looking forward to exploring potential synergies. Best regards, [Your Name]",
+      "personalization_notes": "Priya's background in computer science and AI research, and Loopform's mission to simplify business operations using technology"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore synergies"
+  },
+  {
+    "id": "LEAD-0010",
+    "created_at": "2026-06-05T06:22:08.708056",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS)",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_a",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "scaling sales operations",
+        "improving customer engagement",
+        "optimizing marketing ROI"
+      ],
+      "tech_stack": [
+        "Salesforce",
+        "Marketo",
+        "HubSpot"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Optimizing Growth Strategies for Growthly",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly's recent partnership with a leading marketing automation platform and was impressed by the company's innovative approach to sales and marketing automation. With your background in operations and sales leadership, I believe our solutions could help address some of the challenges you're facing, such as scaling sales operations and optimizing marketing ROI. I'd love to discuss how our platform can help Growthly continue its revenue growth trajectory. Would you be open to a brief call to explore further? Best regards, [Your Name]",
+      "personalization_notes": "Sarah's experience in operations and sales leadership, combined with her strong background in data-driven decision making and process optimization, make her a great fit for our solutions."
+    },
+    "next_steps": "Schedule a follow-up call to discuss how our platform can help Growthly address its pain points and continue its revenue growth"
+  },
+  {
+    "id": "LEAD-0011",
+    "created_at": "2026-06-05T06:22:10.744252",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS) and Data Management",
+      "company_size": "50-200 employees",
+      "funding_stage": "series_a",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "data silos",
+        "inconsistent customer data",
+        "difficulty in measuring sales performance"
+      ],
+      "tech_stack": [
+        "Salesforce",
+        "Marketo",
+        "Tableau"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Enhancing Sales Performance with Data-Driven Insights",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer's recent partnership with a leading marketing automation platform and was impressed by the company's innovative approach to data management. As someone with experience leading sales teams in the SaaS industry, I believe you understand the importance of having a unified customer view and accurate sales performance metrics. I'd love to explore how our solutions can help address data silos and inconsistent customer data, ultimately driving more informed sales decisions. Would you be open to a brief discussion on how we can support DataLayer's growth?",
+      "personalization_notes": "Marcus has experience in leading sales teams in the SaaS industry and DataLayer has been recognized as a top innovator in the data management space"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore how our services can support DataLayer's sales efforts"
+  },
+  {
+    "id": "LEAD-0012",
+    "created_at": "2026-06-05T06:22:13.744525",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Artificial Intelligence",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "Workflow Automation",
+        "Operational Efficiency",
+        "Scalability"
+      ],
+      "tech_stack": [
+        "Machine Learning",
+        "Natural Language Processing",
+        "Cloud Computing"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Revolutionizing Workflow Automation with AI",
+      "first_touch_email_body": "Hi Priya, I came across Loopform's recent launch of an AI-powered workflow automation tool and was impressed by the company's mission to revolutionize the future of work. With your background in computer science and AI research, I believe our solutions could complement Loopform's innovative approach. I'd love to discuss how our technology can help optimize workflow automation and enhance operational efficiency. Looking forward to exploring potential synergies. Best regards.",
+      "personalization_notes": "Priya's background in computer science and AI research, and Loopform's mission to revolutionize the future of work"
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore synergies"
+  },
+  {
+    "id": "LEAD-0013",
+    "created_at": "2026-06-05T11:06:14.907788",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Software as a Service (SaaS)",
+      "company_size": "11-50 employees",
+      "funding_stage": "Series A",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "Scaling operations",
+        "Streamlining processes"
+      ],
+      "tech_stack": [
+        "Cloud-based tools",
+        "Automation software"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Optimizing Operations at Growthly",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly and was impressed by your company's innovative approach to SaaS. As VP of Operations, I'm sure you're constantly looking for ways to optimize and streamline your processes. I'd love to discuss how our solutions can help you scale your operations and drive growth. With your Series A funding, I'm sure you're looking to make the most of your investments. Let's schedule a call to explore how we can help. Best, [Your Name]",
+      "personalization_notes": "Sarah's senior role and Growthly's Series A funding stage indicate a high potential for growth and scalability, making her a prime target for our operations optimization solutions."
+    },
+    "next_steps": "Schedule a follow-up call to discuss operations optimization and potential solutions"
+  },
+  {
+    "id": "LEAD-0014",
+    "created_at": "2026-06-05T11:06:16.390137",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software and Data Analytics",
+      "company_size": "11-50 employees",
+      "funding_stage": "Series A",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "Data Management",
+        "Sales Efficiency"
+      ],
+      "tech_stack": [
+        "Data Analytics Tools",
+        "Sales Software"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring Sales Solutions for DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer and was impressed with the work you're doing in the software and data analytics space. As the Head of Sales, I'm sure you're constantly looking for ways to optimize your sales process and improve efficiency. I'd love to discuss how our solutions can help address some of the common pain points in data management and sales. Would you be open to a quick call to explore further? I've taken a look at your company website and noticed that you're based in New York, USA, and have recently secured Series A funding. I believe our solutions could be a great fit for your growing team. Looking forward to hearing from you.",
+      "personalization_notes": "Marcus is a senior sales leader at a Series A funded company, indicating a high growth potential and possible need for scalable sales solutions."
+    },
+    "next_steps": "Schedule a follow-up call to discuss sales solutions and potential partnership opportunities"
+  },
+  {
+    "id": "LEAD-0015",
+    "created_at": "2026-06-05T11:06:18.121676",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Artificial Intelligence",
+      "company_size": "11-50",
+      "funding_stage": "Seed",
+      "qualification_score": 75,
+      "qualification_reason": "Meets basic criteria",
+      "pain_points": [
+        "Scaling AI infrastructure",
+        "Integrating AI with existing systems"
+      ],
+      "tech_stack": [
+        "Machine Learning",
+        "Natural Language Processing"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring AI Opportunities at Loopform",
+      "first_touch_email_body": "Hi Priya, I came across Loopform and was impressed by the innovative work you're doing in the AI space. As a founder and CEO, you understand the importance of leveraging technology to drive growth. I'd love to discuss how our solutions can help Loopform overcome common AI adoption challenges and improve your existing infrastructure. With your company's seed funding, I believe our expertise can help you make the most of this critical phase. Let's schedule a call to explore further. Best regards, [Your Name]",
+      "personalization_notes": "Priya's role as Founder & CEO at Loopform, combined with the company's seed funding stage, makes her a high-priority lead. The company's focus on AI and its location in San Francisco also suggest a strong potential for growth and innovation."
+    },
+    "next_steps": "Schedule a follow-up call to discuss AI adoption challenges and potential solutions"
+  },
+  {
+    "id": "LEAD-0016",
+    "created_at": "2026-06-06T06:26:06.168921",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Marketing Services",
+      "company_size": "2-10 employees",
+      "funding_stage": "bootstrapped",
+      "qualification_score": 44,
+      "qualification_reason": "Lead scored 44/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Scaling operations with limited resources",
+        "Optimizing marketing services for growth"
+      ],
+      "tech_stack": [
+        "AI-powered marketing tools",
+        "Growth hacking software"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Growth Potential for Growthly",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly and was impressed by your company's innovative approach to marketing services. As a VP of Operations, I understand the challenges of scaling operations while driving growth. I'd love to explore how our solutions can help address these pain points and support Growthly's continued success. With your background in operations, I believe we could have a valuable conversation about optimizing your marketing services for maximum impact. Looking forward to hearing from you.",
+      "personalization_notes": "Sarah's role as VP of Operations and Growthly's focus on marketing services make her a great fit for our solutions. Her company's bootstrapped funding stage and small team size also suggest a need for efficient and effective operations."
+    },
+    "next_steps": "Schedule a follow-up call to discuss Growthly's specific pain points and explore potential solutions."
+  },
+  {
+    "id": "LEAD-0017",
+    "created_at": "2026-06-06T06:26:09.371027",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software Development",
+      "company_size": "1-10 employees",
+      "funding_stage": "bootstrapped",
+      "qualification_score": 30,
+      "qualification_reason": "Lead scored 30/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Limited resources due to bootstrapped funding stage",
+        "Potential challenges in scaling with a small team"
+      ],
+      "tech_stack": []
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring Growth Opportunities for DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer and was impressed by the company's focus on software development. As the Head of Sales, I'm sure you're constantly looking for ways to drive growth and expansion. With DataLayer being bootstrapped, I understand that resources might be limited. I'd love to discuss potential solutions that could help optimize your sales process and improve efficiency. Would you be open to a brief call to explore further? Best regards, [Your Name]",
+      "personalization_notes": "Marcus is the Head of Sales at DataLayer, a small software development company in Philadelphia. The company's bootstrapped funding stage and limited team size present unique challenges, but also opportunities for growth and optimization."
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore how to address the company's pain points"
+  },
+  {
+    "id": "LEAD-0018",
+    "created_at": "2026-06-06T06:26:12.608137",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Software Development",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 59,
+      "qualification_reason": "Lead scored 59/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Scaling software development",
+        "Managing seed funding"
+      ],
+      "tech_stack": [
+        "AI",
+        "Software Development Tools"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring Growth Opportunities for Loopform",
+      "first_touch_email_body": "Hi Priya, I came across Loopform and was impressed with the innovative work you're doing in software development. As a founder and CEO, you must be wearing multiple hats. I'd love to discuss how our solutions can help streamline your operations and drive growth. With your seed funding, I'm sure you're looking to make the most of your investments. Let's schedule a call to explore potential synergies. Best, [Your Name]",
+      "personalization_notes": "Priya is the founder and CEO of Loopform, a software development company with a strong online presence. Her role seniority and the company's seed funding stage make her a promising lead."
+    },
+    "next_steps": "Schedule a follow-up call to discuss potential solutions and explore synergies"
+  },
+  {
+    "id": "LEAD-0019",
+    "created_at": "2026-06-06T06:37:42.948039",
+    "status": "qualified",
+    "contact": {
+      "name": "Sarah Chen",
+      "email": "sarah.chen@growthly.io",
+      "company": "Growthly",
+      "role": "VP of Operations",
+      "linkedin_url": "https://linkedin.com/in/sarahchen"
+    },
+    "lead_details": {
+      "industry": "Marketing Services",
+      "company_size": "2-10 employees",
+      "funding_stage": "bootstrapped",
+      "qualification_score": 44,
+      "qualification_reason": "Lead scored 44/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Scaling marketing operations",
+        "Optimizing workflow efficiency"
+      ],
+      "tech_stack": [
+        "Marketing automation tools",
+        "AI-powered analytics"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Unlocking Growth Opportunities for Growthly",
+      "first_touch_email_body": "Hi Sarah, I came across Growthly and was impressed by your company's innovative approach to marketing services. As a VP of Operations, I understand the challenges of scaling efficiently. I'd love to explore how our solutions can help Growthly streamline operations and drive growth. With your background in operations, I believe we could have a valuable conversation. Would you be open to a brief call to discuss further? Best, [Your Name]",
+      "personalization_notes": "Sarah's senior role and Growthly's bootstrapped funding stage suggest a strong need for efficient operations and strategic growth planning."
+    },
+    "next_steps": "Schedule a follow-up call to discuss Growthly's specific pain points and explore potential solutions."
+  },
+  {
+    "id": "LEAD-0020",
+    "created_at": "2026-06-06T06:37:46.554584",
+    "status": "qualified",
+    "contact": {
+      "name": "Marcus Rivera",
+      "email": "marcus@datalayer.com",
+      "company": "DataLayer",
+      "role": "Head of Sales",
+      "linkedin_url": null
+    },
+    "lead_details": {
+      "industry": "Software Development",
+      "company_size": "10-50 employees",
+      "funding_stage": "bootstrapped",
+      "qualification_score": 45,
+      "qualification_reason": "Lead scored 45/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Limited website presence",
+        "Potential sales process optimization"
+      ],
+      "tech_stack": []
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring Sales Opportunities at DataLayer",
+      "first_touch_email_body": "Hi Marcus, I came across DataLayer and was impressed by the company's focus on software development. As the Head of Sales, I'm sure you're constantly looking for ways to optimize your sales process and drive growth. I'd love to discuss how our solutions can help address potential pain points, such as limited website presence, and explore ways to enhance your sales strategy. Would you be open to a brief call to discuss further? I'm looking forward to hearing from you and learning more about DataLayer's goals. Best regards, [Your Name]",
+      "personalization_notes": "Marcus is a senior sales leader at a bootstrapped software development company with a relatively small team, indicating a potential need for efficient sales processes and strategic growth planning."
+    },
+    "next_steps": "Schedule a follow-up call to discuss sales process optimization and potential solutions"
+  },
+  {
+    "id": "LEAD-0021",
+    "created_at": "2026-06-06T06:37:49.497732",
+    "status": "qualified",
+    "contact": {
+      "name": "Priya Nair",
+      "email": "priya@loopform.ai",
+      "company": "Loopform",
+      "role": "Founder & CEO",
+      "linkedin_url": "https://linkedin.com/in/priyanair"
+    },
+    "lead_details": {
+      "industry": "Software Development",
+      "company_size": "10-50 employees",
+      "funding_stage": "seed",
+      "qualification_score": 59,
+      "qualification_reason": "Lead scored 59/100 based on company size, funding stage, and role seniority.",
+      "pain_points": [
+        "Scalability challenges",
+        "Limited resources"
+      ],
+      "tech_stack": [
+        "AI",
+        "Machine Learning"
+      ]
+    },
+    "outreach": {
+      "first_touch_email_subject": "Exploring Growth Opportunities for Loopform",
+      "first_touch_email_body": "Hi Priya, I came across Loopform and was impressed by the innovative work you're doing in software development. As a founder and CEO, you understand the importance of scalability and efficient resource allocation. I'd love to discuss how our solutions can help address these challenges and drive growth for your company. With your background and experience, I believe our expertise could be a great fit. Looking forward to hearing from you and exploring potential opportunities.",
+      "personalization_notes": "Priya's role as Founder & CEO, combined with Loopform's seed funding stage, suggests a high potential for growth and a need for strategic partnerships."
+    },
+    "next_steps": "Schedule a follow-up call to discuss Loopform's specific pain points and explore potential solutions."
+  }
+]
